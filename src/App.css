@@ -1,0 +1,192 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f7f6;
+  color: #111;
+}
+
+.app-container {
+  min-height: 100vh;
+  max-width: 430px;
+  margin: 0 auto;
+  padding: 32px 22px;
+  text-align: center;
+  background: #f8fbfa;
+}
+
+header h1 {
+  font-size: 2.4rem;
+  font-weight: 800;
+  margin-bottom: 28px;
+  color: #050505;
+  letter-spacing: -1px;
+}
+
+main {
+  width: 100%;
+}
+
+.voice-section {
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 28px 20px 24px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+  margin-bottom: 24px;
+}
+
+.voice-section p {
+  font-size: 1.15rem;
+  margin-bottom: 22px;
+  color: #111;
+}
+
+.mic-btn {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: none;
+  background: #006b5b;
+  color: white;
+  font-size: 2.3rem;
+  cursor: pointer;
+  box-shadow: 0 12px 28px rgba(0, 107, 91, 0.35);
+  transition: all 0.25s ease;
+}
+
+.mic-btn:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 16px 34px rgba(0, 107, 91, 0.45);
+}
+
+.mic-btn:active {
+  transform: scale(0.96);
+}
+
+.mic-btn.active {
+  background: #d62828;
+  animation: pulse 1.2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(214, 40, 40, 0.45);
+  }
+
+  70% {
+    box-shadow: 0 0 0 20px rgba(214, 40, 40, 0);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(214, 40, 40, 0);
+  }
+}
+
+.transcript {
+  margin-top: 24px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #222;
+  background: #f1f5f4;
+  padding: 12px 14px;
+  border-radius: 14px;
+}
+
+.lang-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.lang-buttons button {
+  border: none;
+  background: #e8f3f1;
+  color: #006b5b;
+  padding: 9px 16px;
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.lang-buttons button:hover {
+  background: #006b5b;
+  color: #ffffff;
+}
+
+.results-section {
+  margin-top: 18px;
+}
+
+.results-section > p {
+  font-size: 1.05rem;
+  color: #111;
+  margin-top: 16px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 22px;
+  margin-top: 18px;
+  text-align: left;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+  border-left: 6px solid #006b5b;
+}
+
+.card h3 {
+  font-size: 1.45rem;
+  margin-bottom: 16px;
+  color: #006b5b;
+}
+
+.card p {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.balance {
+  background: #e9f8f4;
+  color: #006b5b !important;
+  padding: 10px 12px;
+  border-radius: 12px;
+  margin-top: 12px;
+  font-weight: 700;
+}
+.login-btn,
+.logout-btn {
+  border: none;
+  background: #006b5b;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.logout-btn {
+  background: #d62828;
+  padding: 8px 14px;
+}
+
+@media (max-width: 480px) {
+  .app-container {
+    padding: 28px 18px;
+  }
+
+  header h1 {
+    font-size: 2.1rem;
+  }
+
+  .mic-btn {
+    width: 95px;
+    height: 95px;
+  }
+}
